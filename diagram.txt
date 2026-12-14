@@ -1,0 +1,13 @@
+Gas Leak Safety Monitor
+=======================
+
+   +-----------------+     +-------------------+     +------------------+
+   | MQ-2 (analog)   | --> |      ESP32        | --> | Buzzer + Relay + |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
