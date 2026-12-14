@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> MQ-2 detects gas; alerts and logs, shuts a valve relay.
+> ESP32 IoT security project (Arduino/C++): MQ-2 detects gas; alerts and logs, shuts a valve relay
 
 An **ESP32 IoT security** project focused on safety monitoring, tamper-evident alerts.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
@@ -27,7 +27,7 @@ Safety monitoring, tamper-evident alerts.
 ```mermaid
 flowchart LR
     A[Input: MQ-2 analog] --> B[Controller: ESP32]
-    B --> C[Output: Buzzer + Relay + Cloud]
+    B --> C[Output: Signed / encrypted telemetry]
     B --> D[Wi-Fi, TLS, MQTT]
     D --> E[Backend: Node + Express]
     E --> F[(MongoDB)]
@@ -53,8 +53,13 @@ Gas-Leak-Safety-Monitor/
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
+## Keywords
+Gas Leak Safety Monitor · ESP32 · ESP32, MQ-2, buzzer, relay · Safety monitoring, tamper-evident alerts. · Arduino · C++ ·
+IoT security · embedded systems · hardware security · firmware · cybersecurity ·
+Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
+
 ## Topics
-`esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `gas` `leak` `safety` `monitor`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `tamper-detection` `gas` `leak` `safety` `monitor`
 
 ---
 
